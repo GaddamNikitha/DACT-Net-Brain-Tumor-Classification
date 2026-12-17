@@ -1,0 +1,30 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Datasets
+data/
+dataset/
+datasets/
+*.zip
+
+# Trained models
+models/
+*.keras
+*.h5
+*.hdf5
+
+# Virtual environments
+venv/
+.venv/
+
+# Sensitive information
+.env
+
+# System files
+.DS_Store
+Thumbs.db
+desktop.ini
